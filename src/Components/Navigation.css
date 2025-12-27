@@ -1,0 +1,13 @@
+
+#Navbar{
+   position: relative;
+    width: 100vw;
+   
+}
+#Shop{
+    position: absolute;
+    top: 100px;
+    left: 60px;
+    cursor: pointer;
+    color: white;
+}

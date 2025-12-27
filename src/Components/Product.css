@@ -1,0 +1,33 @@
+#Products_Container {
+    position: relative;
+    width: 40vw;
+    height: 50vh;
+    /* background-color: black; */
+    border-radius: 20px;
+    border: 2px solid black;
+    margin-left: 50px;
+
+   
+}
+#product{
+    position: absolute;
+    top: 20px;
+    left: 25px;
+}
+#product_image{
+    position: absolute;
+    top: 10px;
+    left: 300px;
+    width: 3px;
+    height: 3px;
+}
+#product_image img{
+    width: 20vw;
+    height: 40vh;
+    border-radius: 10px;
+}
+#button{
+    position: absolute;
+    top: 300px;
+    left: 70px;
+}

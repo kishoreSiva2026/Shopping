@@ -1,0 +1,31 @@
+#Main_Container{
+    background-color: aqua;
+    height: 100vh;
+    width: 100vw;
+    position: relative;
+    
+    
+}
+#Products_Main{
+    width: 50vw;
+    height: 80vh;
+    background-color: white;
+    position:absolute;
+    top: 10vh;
+    left: 5vw;
+    overflow-y: scroll;
+
+}
+#Shooping_img{
+    width: 40vw;
+    height: 80vh;
+   
+    position: absolute;
+    top: 5vh;
+    right: 5px;
+}
+#Shooping_img img{
+    width: 100%;
+   
+   
+}
