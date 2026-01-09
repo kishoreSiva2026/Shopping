@@ -1,0 +1,14 @@
+#About_Main{
+    width: 100%;
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    margin-top: 20px;
+    border-radius: 20px;
+    background-color: violet;
+    margin-top: 50px;
+    color: white;
+}
